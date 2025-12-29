@@ -612,6 +612,43 @@ export default function HomePage() {
               </CardContent>
             )}
           </Card>
+          {/* Course 4 */}
+          <Card className="border border-border w-full">
+            <CardHeader
+              className="cursor-pointer hover:bg-muted/50 transition-colors"
+              onClick={() => toggleProject("PMATH871")}
+            >
+              <div className="flex items-center justify-between">
+                <div>
+                  <CardTitle className="text-lg">Quantum information processing</CardTitle>
+                  <CardDescription>QIC 710/CS 768/CO 681/PMATH 871  • Fall 2025</CardDescription>
+                </div>
+                {expandedProjects.includes("PMATH871") ? (
+                  <ChevronDown className="h-5 w-5 text-muted-foreground" />
+                ) : (
+                  <ChevronRight className="h-5 w-5 text-muted-foreground" />
+                )}
+              </div>
+            </CardHeader>
+            {expandedProjects.includes("PMATH871") && (
+              <CardContent>
+                <div className="space-y-4">
+                  <p className="text-muted-foreground"><strong>Course Rating:</strong> 9/10</p>
+                  <p className="text-muted-foreground"><strong>Instructor:</strong>  Richard Cleve</p>
+                  <p className="text-muted-foreground"><strong>My Grade:</strong> 100</p>
+                  <p className="text-muted-foreground">
+                    <strong>Notes:</strong> This course was my favourite throughout the term. The course starts with the basics of qubits and measurement, and some small, cute things you can do with entanglement. Then it moves on to quantum algorithms, which were super interesting. You also see the path toward solving factoring using quantum computers in polynomial time, going from small problems starting with Deutsch’s problem, then Simon’s problem, and finally Shor’s famous algorithm for the discrete logarithm problem.
+
+Richard’s notes are phenomenal. You can access the notes through his website; they give good intuition and also go deeply into the analysis, while still being very easy to follow. The last part of the course is information theory, which starts by defining density matrices and then Kraus operators, and the equivalence of Kraus and Stinespring, which are all very interesting but not hard at all if you have a good foundation in linear algebra. Finally, you see some quantum games where entanglement does its magic. I can do the math behind how the games work, but I still don’t really have a clue what’s happening.
+
+I wish the course was a bit more proof-based. The assignments and exams were all easy, but they helped you understand the content better. All in all, I really loved this course, and I will for sure do some research in quantum computing, since semidefinite programming plays a crucial role there. I also believe I can make use of the functional analysis I’ve learned, which is cool.
+
+Another reason I loved this course is that it reminded me of my time in informatics olympiads. It has a lot of cool little tricks that you use here and there, and you also need to have a good mathematical foundation, which is a plus for me.
+                                      </p>
+                </div>
+              </CardContent>
+            )}
+          </Card>
 
           {/* Course 4 */}
           <Card className="border border-border w-full">
@@ -652,7 +689,47 @@ export default function HomePage() {
               </CardContent>
             )}
           </Card>
-          
+          {/* Course 4 */}
+          <Card className="border border-border w-full">
+            <CardHeader
+              className="cursor-pointer hover:bg-muted/50 transition-colors"
+              onClick={() => toggleProject("PMATH453")}
+            >
+              <div className="flex items-center justify-between">
+                <div>
+                  <CardTitle className="text-lg">Functional analysis</CardTitle>
+                  <CardDescription>PMATH 453 • Fall 2025</CardDescription>
+                </div>
+                {expandedProjects.includes("CO442") ? (
+                  <ChevronDown className="h-5 w-5 text-muted-foreground" />
+                ) : (
+                  <ChevronRight className="h-5 w-5 text-muted-foreground" />
+                )}
+              </div>
+            </CardHeader>
+            {expandedProjects.includes("PMATH453") && (
+              <CardContent>
+                <div className="space-y-4">
+                  <p className="text-muted-foreground"><strong>Course Rating:</strong> 8/10</p>
+                  <p className="text-muted-foreground"><strong>Instructor:</strong>  Michael Brannan</p>
+                  <p className="text-muted-foreground"><strong>My Grade:</strong> 100</p>
+                  <p className="text-muted-foreground">
+                    <strong>Notes:</strong> This course is (probably) My last course in analysis. After I took linear algebra in first year, I was interested in seeing what happens in infinite dimensions and heard that this course is basically linear algebra in infinite dimensions, but it was a lot more than that. I didn’t have that much appreciation for this course throughout the term, but for the final exam, when I started studying continuously for 10 days (god bless Brannan, the GOAT, for changing my final exam date), my feelings changed. Every time I finish an interesting pure math course, I wish I will encounter it in my research at some point.
+
+The course starts with basic topology and the equivalence of AC, Zorn’s Lemma, and the well-ordering principle, and then introduces nets. The second chapter is about Banach spaces. It starts to get interesting when you begin using the Baire Category Theorem to prove results about Banach spaces (like Banach–Steinhaus and the Closed Graph Theorem). After that, you learn about Hilbert spaces (unconditional convergence, Parseval’s inequality, etc.), and you finish this chapter with the Hahn–Banach Theorem, which has a surprisingly easy proof.
+
+The third chapter is about locally compact topological vector spaces, where you learn about geometric versions of the Hahn–Banach Theorem (separation theorems you learn in finite dimensions are generalized to LCTVS). Then you move on to results about weak and weak-* topologies, mainly the Banach–Alaoglu Theorem. Finally, they introduce extreme points and prove Krein–Milman.
+
+The final chapter is what people usually think of when you say “infinite-dimensional linear algebra.” We started with adjoint operators, then normal operators, and the proof of the existence of square roots for positive normal operators. Then we talked about spectra, which I didn’t fully understand because it used complex analysis, which I didn’t know much of. But other than the proofs that used complex analysis, everything else was super interesting. We finished with results on normal compact operators.
+
+This course used a lot of measure theory and Fourier analysis. Although I took measure theory before this course, I still didn’t quite get the measure-theoretic parts (because we did not cover anything on product measures). Fourier analysis was confusing too, but if you think of it as working with an orthonormal basis, things become easier.
+
+All in all, I think I learned a lot, and I might consider PMATH 810 in the future.
+                                      </p>
+                </div>
+              </CardContent>
+            )}
+          </Card>
 
           {/* Course 4 */}
           <Card className="border border-border w-full">
@@ -880,8 +957,10 @@ export default function HomePage() {
                 </div>
               </CardContent>
             )}
+            
           </Card>
-
+          
+          
           {/* Course 4 */}
           <Card className="border border-border w-full">
             <CardHeader
