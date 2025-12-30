@@ -600,7 +600,7 @@ export default function HomePage() {
                   <p className="text-muted-foreground"><strong>My Grade:</strong> 98</p>
                   <p className="text-muted-foreground">
                     <strong>Notes:</strong> A wise man once said, It's always a good idea to take Levent's courses.
-                     When Levent proved min cut/ max flow using duality and TU matrices. Another memorable part of
+                     When Levent proved min cut/ max flow using duality and TU matrices, I realized I want to do this type of research in my life. Another memorable part of
                       this course was learning that we can solve the Linear programming relaxation of TSP
                        with subtour elimination constraint (which are exponentially many) using ellipsoid method and 
                        network flows in Polynomial time.
@@ -718,7 +718,7 @@ Another reason I loved this course is that it reminded me of my time in informat
 
 The course starts with basic topology and the equivalence of AC, Zorn’s Lemma, and the well-ordering principle, and then introduces nets. The second chapter is about Banach spaces. It starts to get interesting when you begin using the Baire Category Theorem to prove results about Banach spaces (like Banach–Steinhaus and the Closed Graph Theorem). After that, you learn about Hilbert spaces (unconditional convergence, Parseval’s inequality, etc.), and you finish this chapter with the Hahn–Banach Theorem, which has a surprisingly easy proof.
 
-The third chapter is about locally compact topological vector spaces, where you learn about geometric versions of the Hahn–Banach Theorem (separation theorems you learn in finite dimensions are generalized to LCTVS). Then you move on to results about weak and weak-* topologies, mainly the Banach–Alaoglu Theorem. Finally, they introduce extreme points and prove Krein–Milman.
+The third chapter is about locally convex topological vector spaces, where you learn about geometric versions of the Hahn–Banach Theorem (separation theorems you learn in finite dimensions are generalized to LCTVS). Then you move on to results about weak and weak-* topologies, mainly the Banach–Alaoglu Theorem. Finally, they introduce extreme points and prove Krein–Milman.
 
 The final chapter is what people usually think of when you say “infinite-dimensional linear algebra.” We started with adjoint operators, then normal operators, and the proof of the existence of square roots for positive normal operators. Then we talked about spectra, which I didn’t fully understand because it used complex analysis, which I didn’t know much of. But other than the proofs that used complex analysis, everything else was super interesting. We finished with results on normal compact operators.
 
