@@ -111,6 +111,85 @@ export default function HomePage() {
                   <Card className="border border-border">
                     <CardHeader
                       className="cursor-pointer hover:bg-muted/50 transition-colors"
+                      onClick={() => toggleProject("graphic-tsp")}
+                    >
+                      <div className="flex items-center justify-between">
+                        <div>
+                          <CardTitle className="text-lg">Approximating Graphic TSP by b-Matchings</CardTitle>
+                          <CardDescription>
+                            This paper is by far my favourite, and I really enjoyed working on it.
+                          </CardDescription>
+                        </div>
+                        {expandedProjects.includes("graphic-tsp") ? (
+                          <ChevronDown className="h-5 w-5 text-muted-foreground shrink-0" />
+                        ) : (
+                          <ChevronRight className="h-5 w-5 text-muted-foreground shrink-0" />
+                        )}
+                      </div>
+                    </CardHeader>
+                    {expandedProjects.includes("graphic-tsp") && (
+                      <CardContent>
+                        <div className="space-y-4">
+                          <p className="text-muted-foreground">
+                            Joint work with Swati Gupta and Levent Tunçel. We develop a b-matching-based approach to graphic TSP
+                            that improves the approximation ratio and the upper bound on the integrality gap of the subtour LP
+                            from <InlineMath math="7/5" /> to <InlineMath math="89/64" />.
+                          </p>
+                          <p className="text-muted-foreground">
+                            <a href="https://arxiv.org/abs/2611.13585" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">
+                              Read the paper (arXiv:2611.13585)
+                            </a>
+                          </p>
+                          {/* Graphic TSP story can be added here. */}
+                        </div>
+                      </CardContent>
+                    )}
+                  </Card>
+
+                  <Card className="border border-border">
+                    <CardHeader
+                      className="cursor-pointer hover:bg-muted/50 transition-colors"
+                      onClick={() => toggleProject("metric-tsp")}
+                    >
+                      <div className="flex items-center justify-between">
+                        <div>
+                          <CardTitle className="text-lg">Recursive Double-Edge Deletion for Metric TSP</CardTitle>
+                          <CardDescription>
+                            A new approximation algorithm for metric TSP with ratio <InlineMath math="3/2-10^{-7}" />.
+                          </CardDescription>
+                        </div>
+                        {expandedProjects.includes("metric-tsp") ? (
+                          <ChevronDown className="h-5 w-5 text-muted-foreground shrink-0" />
+                        ) : (
+                          <ChevronRight className="h-5 w-5 text-muted-foreground shrink-0" />
+                        )}
+                      </div>
+                    </CardHeader>
+                    {expandedProjects.includes("metric-tsp") && (
+                      <CardContent>
+                        <div className="space-y-4">
+                          <p className="text-muted-foreground">
+                            Joint work with Swati Gupta and Levent Tunçel. Motivated by our graphic TSP work, we combine
+                            maximum-entropy spanning-tree sampling with two double-edge deletion procedures to account for
+                            connectivity and parity correction together.
+                          </p>
+                          <p className="text-muted-foreground">
+                            The paper gives a randomized polynomial-time algorithm with an expected approximation guarantee of
+                            <InlineMath math="3/2-10^{-7}" />. The Lean 4 formalization verifies the existence of a tour with this
+                            bound relative to every feasible subtour LP solution, and hence the integrality-ratio bound.
+                          </p>
+                          <p className="text-muted-foreground flex flex-wrap gap-4">
+                            <a href="https://github.com/Mehrdad-Sohrabi/Metric-TSP/blob/main/paper/main.pdf" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">Read the paper</a>
+                            <a href="https://github.com/Mehrdad-Sohrabi/Metric-TSP" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">Lean formalization and project</a>
+                          </p>
+                        </div>
+                      </CardContent>
+                    )}
+                  </Card>
+
+                  <Card className="border border-border">
+                    <CardHeader
+                      className="cursor-pointer hover:bg-muted/50 transition-colors"
                       onClick={() => toggleProject("matroid-intersection")}
                     >
                       <div className="flex items-center justify-between">
@@ -303,9 +382,8 @@ export default function HomePage() {
                 <div>
                   <CardTitle className="text-lg">University of Waterloo</CardTitle>
                   <CardDescription>
-                    Bachelor of Combinatorics & Optimization<br />
-                    Bachelor of Computer Science<br />
-                    Bachelor of Pure Mathematics
+                    Bachelor of Mathematics (BMath), Dean’s Honours<br />
+                    Majors: Combinatorics & Optimization, Computer Science, and Pure Mathematics
                   </CardDescription>
                 </div>
                 <Badge variant="secondary">2022–2026</Badge>
@@ -323,12 +401,29 @@ export default function HomePage() {
           <div className="space-y-4">
             <Card>
               <CardHeader>
+                <div className="flex justify-between items-start gap-4">
+                  <div>
+                    <CardTitle className="text-lg">Research Associate</CardTitle>
+                    <CardDescription>University of Waterloo, C&O Dept.</CardDescription>
+                  </div>
+                  <Badge variant="secondary">Sep 2026 – Present</Badge>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm text-muted-foreground">
+                  One-year research appointment through August 2027, focusing on approximation algorithms for the Travelling Salesman Problem and combinatorial optimization.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardHeader>
                 <div className="flex justify-between items-start">
                   <div>
                     <CardTitle className="text-lg">Undergraduate Research Assistant</CardTitle>
                     <CardDescription>University of Waterloo, C&O Dept.</CardDescription>
                   </div>
-                  <Badge variant="secondary">May 2025 – Present</Badge>
+                  <Badge variant="secondary">May 2025 – Aug 2026</Badge>
                 </div>
               </CardHeader>
               <CardContent>
@@ -417,12 +512,14 @@ export default function HomePage() {
             Awards & Honors
           </h3>
           <div className="grid md:grid-cols-2 gap-4">
+            <Card><CardHeader><CardTitle className="text-base">Dr. PL Kannappan Memorial Scholarship in Pure Mathematics</CardTitle><CardDescription>2027 (awarded Dec. 2026)</CardDescription></CardHeader></Card>
             <Card><CardHeader><CardTitle className="text-base">APIO Gold Medal</CardTitle><CardDescription>2021</CardDescription></CardHeader></Card>
             <Card><CardHeader><CardTitle className="text-base">Iran NOI Gold Medal</CardTitle><CardDescription>2020</CardDescription></CardHeader></Card>
             <Card><CardHeader><CardTitle className="text-base">Iran NOI Bronze Medal</CardTitle><CardDescription>2019</CardDescription></CardHeader></Card>
-            <Card><CardHeader><CardTitle className="text-base">Waterloo ICPC Gold Team</CardTitle><CardDescription>2023</CardDescription></CardHeader></Card>
-            <Card><CardHeader><CardTitle className="text-base">Math Undergraduate Research Award</CardTitle><CardDescription>2024, 2025</CardDescription></CardHeader></Card>
-            <Card><CardHeader><CardTitle className="text-base">President’s Research Award</CardTitle><CardDescription>2024, 2025</CardDescription></CardHeader></Card>
+            <Card><CardHeader><CardTitle className="text-base">ICPC East Central North America Regional – 3rd Place (Waterloo Red)</CardTitle><CardDescription>2025</CardDescription></CardHeader></Card>
+            <Card><CardHeader><CardTitle className="text-base">ICPC East Central North America Regional – 15th Place (Waterloo Gold)</CardTitle><CardDescription>2023</CardDescription></CardHeader></Card>
+            <Card><CardHeader><CardTitle className="text-base">Math Undergraduate Research Award</CardTitle><CardDescription>2024–2026</CardDescription></CardHeader></Card>
+            <Card><CardHeader><CardTitle className="text-base">President’s Research Award</CardTitle><CardDescription>2024–2026</CardDescription></CardHeader></Card>
             <Card><CardHeader><CardTitle className="text-base">International Grandmaster on Codeforces</CardTitle></CardHeader></Card>
           </div>
         </div>
@@ -431,14 +528,32 @@ export default function HomePage() {
         <div>
           <h3 className="text-xl font-semibold text-foreground mb-4 flex items-center">
             <BookOpen className="mr-2 h-5 w-5 text-primary" />
-            Publication
+            Publications and Preprints
           </h3>
-          <Card>
-            <CardHeader>
-              <CardTitle className="text-base">The Hat Guessing Number of Cactus Graphs and Cycles</CardTitle>
-              <CardDescription>with Jeremy Chizewer et al., Discrete Mathematics</CardDescription>
-            </CardHeader>
-          </Card>
+          <div className="space-y-4">
+            <Card>
+              <CardHeader>
+                <CardTitle className="text-base">
+                  <a href="https://arxiv.org/abs/2611.13585" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">Approximating Graphic TSP by b-Matchings</a>
+                </CardTitle>
+                <CardDescription>Swati Gupta, Mehrdad Sohrabi, and Levent Tunçel · arXiv preprint, 2026</CardDescription>
+              </CardHeader>
+            </Card>
+            <Card>
+              <CardHeader>
+                <CardTitle className="text-base">
+                  <a href="https://github.com/Mehrdad-Sohrabi/Metric-TSP" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">Recursive Double-Edge Deletion for Metric TSP</a>
+                </CardTitle>
+                <CardDescription>Swati Gupta, Mehrdad Sohrabi, and Levent Tunçel · Public manuscript and Lean formalization, 2026</CardDescription>
+              </CardHeader>
+            </Card>
+            <Card>
+              <CardHeader>
+                <CardTitle className="text-base">The Hat Guessing Number of Cactus Graphs and Cycles</CardTitle>
+                <CardDescription>with Jeremy Chizewer et al., Discrete Mathematics</CardDescription>
+              </CardHeader>
+            </Card>
+          </div>
         </div>
 
         {/* Talks */}
@@ -448,6 +563,18 @@ export default function HomePage() {
             Talks
           </h3>
           <div className="space-y-4">
+            <Card>
+              <CardHeader>
+                <CardTitle className="text-base">The Kadison–Singer Problem</CardTitle>
+                <CardDescription>2026</CardDescription>
+              </CardHeader>
+            </Card>
+            <Card>
+              <CardHeader>
+                <CardTitle className="text-base">Approximating Graphic TSP by b-Matchings</CardTitle>
+                <CardDescription>2026</CardDescription>
+              </CardHeader>
+            </Card>
             <Card>
               <CardHeader>
                 <CardTitle className="text-base">Facial Dimension Signatures of Spectrahedra: Representations, Bounds and Complexity</CardTitle>
@@ -1031,7 +1158,7 @@ All in all, I think I learned a lot, and I might consider PMATH 810 in the futur
             <div className="text-sm text-muted-foreground">
               <p>Department of Combinatorics and Optimization</p>
               <p>University of Waterloo</p>
-              <p>Office: MC, Room 5121</p>
+              <p>Office: MC, Room 5027</p>
             </div>
           </div>
         </div>
