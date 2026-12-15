@@ -171,6 +171,9 @@ export default function HomePage() {
                           <p className="text-muted-foreground">
                             Joint work with Swati Gupta and Levent Tunçel.
                           </p>
+                          <p className="text-muted-foreground">
+                            <a href="https://github.com/Mehrdad-Sohrabi/Metric-TSP" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">GitHub</a>
+                          </p>
                         </div>
                       </CardContent>
                     )}
