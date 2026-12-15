@@ -169,18 +169,7 @@ export default function HomePage() {
                       <CardContent>
                         <div className="space-y-4">
                           <p className="text-muted-foreground">
-                            Joint work with Swati Gupta and Levent Tunçel. Motivated by our graphic TSP work, we combine
-                            maximum-entropy spanning-tree sampling with two double-edge deletion procedures to account for
-                            connectivity and parity correction together.
-                          </p>
-                          <p className="text-muted-foreground">
-                            The paper gives a randomized polynomial-time algorithm with an expected approximation guarantee of
-                            <InlineMath math="3/2-10^{-7}" />. The Lean 4 formalization verifies the existence of a tour with this
-                            bound relative to every feasible subtour LP solution, and hence the integrality-ratio bound.
-                          </p>
-                          <p className="text-muted-foreground flex flex-wrap gap-4">
-                            <a href="https://github.com/Mehrdad-Sohrabi/Metric-TSP/blob/main/paper/main.pdf" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">Read the paper</a>
-                            <a href="https://github.com/Mehrdad-Sohrabi/Metric-TSP" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">Lean formalization and project</a>
+                            Joint work with Swati Gupta and Levent Tunçel.
                           </p>
                         </div>
                       </CardContent>
