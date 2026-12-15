@@ -39,7 +39,7 @@ export default function HomePage() {
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div>
               <h1 className="text-3xl font-bold text-foreground"> Mehrdad Sohrabi</h1>
-              <p className="text-lg text-muted-foreground">Student at the University of Waterloo</p>
+              <p className="text-lg text-muted-foreground">Research Associate at the University of Waterloo</p>
             </div>
             <nav className="flex gap-2">
               <Button
@@ -70,8 +70,12 @@ export default function HomePage() {
                 <div>
                   <h2 className="text-xl font-semibold text-foreground mb-4">About Me</h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">
-                    I am a fourth year student at the University of Waterloo, majoring in Combinatorics & Optimization,
-                    Computer Science, and Pure Mathematics.
+                    I graduated from the University of Waterloo in 2026 with a Bachelor of Mathematics (BMath), majoring in
+                    Combinatorics & Optimization, Computer Science, and Pure Mathematics.
+                    <br />
+                    <br />
+                    In September 2026, I started a one-year appointment as a Research Associate at the University of Waterloo,
+                    working on the Travelling Salesman Problem.
                     <br />
                     <br />
                     In high school, I enjoyed participating in competitive programming contests.
