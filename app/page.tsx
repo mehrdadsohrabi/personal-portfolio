@@ -770,38 +770,6 @@ export default function HomePage() {
             )}
           </Card>
 
-          {/* PMATH 352 */}
-          <Card className="border border-border w-full">
-            <CardHeader
-              className="cursor-pointer hover:bg-muted/50 transition-colors"
-              onClick={() => toggleProject("PMATH352")}
-            >
-              <div className="flex items-center justify-between">
-                <div>
-                  <CardTitle className="text-lg">Complex Analysis</CardTitle>
-                  <CardDescription>PMATH 352 • Winter 2026</CardDescription>
-                </div>
-                {expandedProjects.includes("PMATH352") ? (
-                  <ChevronDown className="h-5 w-5 text-muted-foreground" />
-                ) : (
-                  <ChevronRight className="h-5 w-5 text-muted-foreground" />
-                )}
-              </div>
-            </CardHeader>
-            {expandedProjects.includes("PMATH352") && (
-              <CardContent>
-                <div className="space-y-4">
-                  <p className="text-muted-foreground"><strong>Course Rating:</strong> 8.5/10</p>
-                  <p className="text-muted-foreground"><strong>Instructor:</strong> Jason Bell</p>
-                  <p className="text-muted-foreground"><strong>My Grade:</strong> 97</p>
-                  <p className="text-muted-foreground">
-                    <strong>Notes:</strong> Jason is hilarious. So many jokes! I loved the course and the way he taught it, including the assignments and the exam. Apparently, some people didn’t enjoy it quite as much as I did (their fault, of course).</p>
-                  <p className="text-muted-foreground">Complex analysis is indeed black magic.</p>
-                </div>
-              </CardContent>
-            )}
-          </Card>
-
           {/* Course 4 */}
           <Card className="border border-border w-full">
             <CardHeader
@@ -916,6 +884,38 @@ This course used a lot of measure theory and Fourier analysis. Although I took m
 
 All in all, I think I learned a lot, and I might consider PMATH 810 in the future.
                                       </p>
+                </div>
+              </CardContent>
+            )}
+          </Card>
+
+          {/* PMATH 352 */}
+          <Card className="border border-border w-full">
+            <CardHeader
+              className="cursor-pointer hover:bg-muted/50 transition-colors"
+              onClick={() => toggleProject("PMATH352")}
+            >
+              <div className="flex items-center justify-between">
+                <div>
+                  <CardTitle className="text-lg">Complex Analysis</CardTitle>
+                  <CardDescription>PMATH 352 • Winter 2026</CardDescription>
+                </div>
+                {expandedProjects.includes("PMATH352") ? (
+                  <ChevronDown className="h-5 w-5 text-muted-foreground" />
+                ) : (
+                  <ChevronRight className="h-5 w-5 text-muted-foreground" />
+                )}
+              </div>
+            </CardHeader>
+            {expandedProjects.includes("PMATH352") && (
+              <CardContent>
+                <div className="space-y-4">
+                  <p className="text-muted-foreground"><strong>Course Rating:</strong> 8.5/10</p>
+                  <p className="text-muted-foreground"><strong>Instructor:</strong> Jason Bell</p>
+                  <p className="text-muted-foreground"><strong>My Grade:</strong> 97</p>
+                  <p className="text-muted-foreground">
+                    <strong>Notes:</strong> Jason is hilarious. So many jokes! I loved the course and the way he taught it, including the assignments and the exam. Apparently, some people didn’t enjoy it quite as much as I did (their fault, of course).</p>
+                  <p className="text-muted-foreground">Complex analysis is indeed black magic.</p>
                 </div>
               </CardContent>
             )}
