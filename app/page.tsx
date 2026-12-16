@@ -80,7 +80,7 @@ export default function HomePage() {
                     In high school, I enjoyed participating in competitive programming contests.
                     <br />
                     <br />
-                    Outside of academics, I spend a lot of time at the gym (chest day is my favorite). I also love
+                    Outside of academics, I spend a lot of time at the gym (chest day used to be my favourite). Update: I might like back days more now, since I can do a (clean?) <a className="text-blue-600 underline" href="/muscle-up.mp4" target="_blank" rel="noopener noreferrer">muscle-up</a> and a 90-lb weighted pull-up. I also love
                     hiking, if you suggest a trail, I'll always be up for it. My current bench press PR is 265 lbs. I
                     enjoy almost every sport, with the exception of climbing, American football, and baseball.
                   </p>
