@@ -765,6 +765,7 @@ export default function HomePage() {
                   <p className="text-muted-foreground">The part that was new to me in continuous optimization (LP stuff) was iterative rounding. It’s amazingly simple and powerful. I wish we could get the same kind of extreme point arguments to work for SDPs. Life would be great.</p>
                   <p className="text-muted-foreground">And then there were spectral methods. OH MY GOD, this stuff is so gooooood. Cheeger’s inequality and an even stronger form of graph sparsification were the cherry on top.</p>
                   <p className="text-muted-foreground">Kevin was also a very fun part of this course. I should write down the stories from this class one day. A reminder to myself so I don’t forget — the tally of every time Kevin or Lap Chi said “AI” in class (17 times!), Kevin sitting in the front row playing a game, and the time he showed Lap Chi the rabbit with the clock.</p>
+                  <p><a className="text-blue-600 underline" href="/cs466.mp4" target="_blank" rel="noopener noreferrer">Class Video</a></p>
                 </div>
               </CardContent>
             )}
@@ -1151,44 +1152,9 @@ All in all, I think I learned a lot, and I might consider PMATH 810 in the futur
           </Card>
           
           
-          {/* Course 4 */}
-          <Card className="border border-border w-full">
-            <CardHeader
-              className="cursor-pointer hover:bg-muted/50 transition-colors"
-              onClick={() => toggleProject("CO444")}
-            >
-              <div className="flex items-center justify-between">
-                <div>
-                  <CardTitle className="text-lg">Algebraic Graph theory</CardTitle>
-                  <CardDescription>CO 444 • Winter 2025</CardDescription>
-                </div>
-                {expandedProjects.includes("CO444") ? (
-                  <ChevronDown className="h-5 w-5 text-muted-foreground" />
-                ) : (
-                  <ChevronRight className="h-5 w-5 text-muted-foreground" />
-                )}
-              </div>
-            </CardHeader>
-            {expandedProjects.includes("CO444") && (
-              <CardContent>
-                <div className="space-y-4">
-                  <p className="text-muted-foreground"><strong>Course Rating:</strong> 2/10</p>
-                  <p className="text-muted-foreground"><strong>Instructor:</strong>  Jane Gao</p>
-                  <p className="text-muted-foreground"><strong>My Grade:</strong> 99</p>
-                  <p className="text-muted-foreground">
-                    <strong>Notes:</strong> 
-                   I wasted my money on this course. Me and my friend were super excited about
-                    this course, since we both loved graph theory and linear algebra. I don't think 
-                    I learnt a single thing in this course that I did not know before. Assignments 
-                    were super easy/not interesting and the grading scheme was in a way that everyone
-                     will get a high mark, without needing to do much. Projects were horrible.
-                      I did like Jane. She is a pretty kind person. But I did not enjoy her 
-                      teaching Maybe I am biased cause I have taken Levent/Swamy courses before.
-                                        </p>
-                </div>
-              </CardContent>
-            )}
-          </Card>
+          <p className="text-muted-foreground mt-4">
+            There are two courses related to my research areas that I didn&apos;t enjoy because of the way they were taught: CO 444 and PMATH 464. I don&apos;t think I learnt a single useful thing from these two.
+          </p>
 
 
         </div>
