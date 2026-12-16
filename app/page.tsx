@@ -603,42 +603,6 @@ export default function HomePage() {
       <div className="max-w-6xl mx-auto">
         <div className="grid md:grid-cols-1 gap-8 justify-items-center">
 
-          {/* CS 466 */}
-          <Card className="border border-border w-full">
-            <CardHeader
-              className="cursor-pointer hover:bg-muted/50 transition-colors"
-              onClick={() => toggleProject("CS466")}
-            >
-              <div className="flex items-center justify-between">
-                <div>
-                  <CardTitle className="text-lg">Algorithm Design and Analysis</CardTitle>
-                  <CardDescription>CS 466 • Spring 2026</CardDescription>
-                </div>
-                {expandedProjects.includes("CS466") ? (
-                  <ChevronDown className="h-5 w-5 text-muted-foreground" />
-                ) : (
-                  <ChevronRight className="h-5 w-5 text-muted-foreground" />
-                )}
-              </div>
-            </CardHeader>
-            {expandedProjects.includes("CS466") && (
-              <CardContent>
-                <div className="space-y-4">
-                  <p className="text-muted-foreground"><strong>Course Rating:</strong> 10/10</p>
-                  <p className="text-muted-foreground"><strong>Instructor:</strong> Lap Chi Lau</p>
-                  <p className="text-muted-foreground"><strong>My Grade:</strong> 100</p>
-                  <p className="text-muted-foreground">
-                    <strong>Notes:</strong> Lap Chi is an amazing person. He’s so kind and SO knowledgeable. I’ll take anything he offers, for sure. This course with him was fantastic! Given my background, I thought I’d find most of the material either too easy or just not that interesting. I was so wrong. The stuff we learned was beautiful.</p>
-                  <p className="text-muted-foreground">There were three parts to the course. We started with randomized algorithms, including Karger’s classic min-cut algorithm, applications of Chernoff bounds and graph sparsification (so cool!). Lap Chi sprinkled in some research along the way. Even in the <a className="text-blue-600 underline" href="https://cs.uwaterloo.ca/~lapchi/cs466-2026/notes/L01.pdf#page=6" target="_blank" rel="noopener noreferrer">first lecture</a>, we saw how the probability of a particular min-cut surviving Karger’s algorithm tells you that a connected undirected graph on <InlineMath math="n" /> vertices has at most <InlineMath math="n(n-1)/2" /> distinct min-cuts. In the next lecture, we saw how isolating cuts help you find a minimum Steiner cut.</p>
-                  <p className="text-muted-foreground">Going in, I thought I wouldn’t care about streaming at all (who cares about memory anyway lol), but it was actually okay. We also saw some beautiful algebraic techniques for finding matchings and the max-information-flow min-cut theorem in network coding.</p>
-                  <p className="text-muted-foreground">The part that was new to me in continuous optimization (LP stuff) was iterative rounding. It’s amazingly simple and powerful. I wish we could get the same kind of extreme point arguments to work for SDPs. Life would be great.</p>
-                  <p className="text-muted-foreground">And then there were spectral methods. OH MY GOD, this stuff is so gooooood. Cheeger’s inequality and an even stronger form of graph sparsification were the cherry on top.</p>
-                  <p className="text-muted-foreground">Kevin was also a very fun part of this course. I should write down the stories from this class one day. A reminder to myself so I don’t forget — the tally of every time Kevin or Lap Chi said “AI” in class (17 times!), Kevin sitting in the front row playing a game, and the time he showed Lap Chi the rabbit with the clock.</p>
-                </div>
-              </CardContent>
-            )}
-          </Card>
-
           {/* Course 1 */}
           <Card className="border border-border w-full">
             <CardHeader
@@ -770,6 +734,42 @@ export default function HomePage() {
               </CardContent>
             )}
           </Card>
+          {/* CS 466 */}
+          <Card className="border border-border w-full">
+            <CardHeader
+              className="cursor-pointer hover:bg-muted/50 transition-colors"
+              onClick={() => toggleProject("CS466")}
+            >
+              <div className="flex items-center justify-between">
+                <div>
+                  <CardTitle className="text-lg">Algorithm Design and Analysis</CardTitle>
+                  <CardDescription>CS 466 • Spring 2026</CardDescription>
+                </div>
+                {expandedProjects.includes("CS466") ? (
+                  <ChevronDown className="h-5 w-5 text-muted-foreground" />
+                ) : (
+                  <ChevronRight className="h-5 w-5 text-muted-foreground" />
+                )}
+              </div>
+            </CardHeader>
+            {expandedProjects.includes("CS466") && (
+              <CardContent>
+                <div className="space-y-4">
+                  <p className="text-muted-foreground"><strong>Course Rating:</strong> 10/10</p>
+                  <p className="text-muted-foreground"><strong>Instructor:</strong> Lap Chi Lau</p>
+                  <p className="text-muted-foreground"><strong>My Grade:</strong> 100</p>
+                  <p className="text-muted-foreground">
+                    <strong>Notes:</strong> Lap Chi is an amazing person. He’s so kind and SO knowledgeable. I’ll take anything he offers, for sure. This course with him was fantastic! Given my background, I thought I’d find most of the material either too easy or just not that interesting. I was so wrong. The stuff we learned was beautiful.</p>
+                  <p className="text-muted-foreground">There were three parts to the course. We started with randomized algorithms, including Karger’s classic min-cut algorithm, applications of Chernoff bounds and graph sparsification (so cool!). Lap Chi sprinkled in some research along the way. Even in the <a className="text-blue-600 underline" href="https://cs.uwaterloo.ca/~lapchi/cs466-2026/notes/L01.pdf#page=6" target="_blank" rel="noopener noreferrer">first lecture</a>, we saw how the probability of a particular min-cut surviving Karger’s algorithm tells you that a connected undirected graph on <InlineMath math="n" /> vertices has at most <InlineMath math="n(n-1)/2" /> distinct min-cuts. In the next lecture, we saw how isolating cuts help you find a minimum Steiner cut.</p>
+                  <p className="text-muted-foreground">Going in, I thought I wouldn’t care about streaming at all (who cares about memory anyway lol), but it was actually okay. We also saw some beautiful algebraic techniques for finding matchings and the max-information-flow min-cut theorem in network coding.</p>
+                  <p className="text-muted-foreground">The part that was new to me in continuous optimization (LP stuff) was iterative rounding. It’s amazingly simple and powerful. I wish we could get the same kind of extreme point arguments to work for SDPs. Life would be great.</p>
+                  <p className="text-muted-foreground">And then there were spectral methods. OH MY GOD, this stuff is so gooooood. Cheeger’s inequality and an even stronger form of graph sparsification were the cherry on top.</p>
+                  <p className="text-muted-foreground">Kevin was also a very fun part of this course. I should write down the stories from this class one day. A reminder to myself so I don’t forget — the tally of every time Kevin or Lap Chi said “AI” in class (17 times!), Kevin sitting in the front row playing a game, and the time he showed Lap Chi the rabbit with the clock.</p>
+                </div>
+              </CardContent>
+            )}
+          </Card>
+
           {/* PMATH 352 */}
           <Card className="border border-border w-full">
             <CardHeader
