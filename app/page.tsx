@@ -74,7 +74,7 @@ export default function HomePage() {
                     Combinatorics & Optimization, Computer Science, and Pure Mathematics.
                     <br />
                     <br />
-                    In September 2026, I started a one-year appointment as a Research Associate in the Department of Combinatorics and Optimization (C&amp;O) at the University of Waterloo. I work with <a className="text-blue-600 underline" href="https://www.math.uwaterloo.ca/~ltuncel/" target="_blank" rel="noopener noreferrer">Professor Levent Tunçel</a> on the Travelling Salesman Problem.
+                    In September 2026, I started a one-year appointment as a Research Associate in the Department of Combinatorics and Optimization (C&amp;O) at the University of Waterloo with <a className="text-blue-600 underline" href="https://www.math.uwaterloo.ca/~ltuncel/" target="_blank" rel="noopener noreferrer">Professor Levent Tunçel</a>. Currently, I’m focused on the Travelling Salesman Problem (TSP).
                     <br />
                     <br />
                     In high school, I enjoyed participating in competitive programming contests.
