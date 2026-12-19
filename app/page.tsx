@@ -152,7 +152,7 @@ export default function HomePage() {
                     >
                       <div className="flex items-center justify-between">
                         <div>
-                          <CardTitle className="text-lg">Recursive Double-Edge Deletion for Metric TSP</CardTitle>
+                          <CardTitle className="text-lg">A 1.4999999-Approximation Algorithm for Metric TSP</CardTitle>
                           <CardDescription>
                             A new approximation algorithm for metric TSP with ratio <InlineMath math="3/2-10^{-7}" />.
                           </CardDescription>
@@ -533,7 +533,7 @@ export default function HomePage() {
             <Card>
               <CardHeader>
                 <CardTitle className="text-base">
-                  <a href="https://github.com/Mehrdad-Sohrabi/Metric-TSP" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">Recursive Double-Edge Deletion for Metric TSP</a>
+                  <a href="https://github.com/Mehrdad-Sohrabi/Metric-TSP" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">A 1.4999999-Approximation Algorithm for Metric TSP</a>
                 </CardTitle>
                 <CardDescription>Swati Gupta, Mehrdad Sohrabi, and Levent Tunçel · Public manuscript and Lean formalization, 2026</CardDescription>
               </CardHeader>
